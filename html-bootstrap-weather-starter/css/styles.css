@@ -1,0 +1,39 @@
+/*
+  Bootstrap 5 and Custom CSS Instruction Checklist
+
+  This file contains comments only. No CSS rules are included.
+
+  STEP 1 - Set up the design foundation
+  - Confirm Bootstrap 5 is loaded before this stylesheet.
+  - Define color, spacing, typography, and shadow variables.
+  - Add a consistent box sizing rule for all elements.
+
+  STEP 2 - Style the global page
+  - Set the page background and text colors.
+  - Add readable base typography and line heights.
+  - Style links, buttons, images, and form controls.
+
+  STEP 3 - Style the navigation and layout
+  - Style the navbar, brand, links, and mobile toggler.
+  - Add section spacing and a consistent content width.
+  - Style the hero, about, skills, projects, weather, contact, and footer areas.
+
+  STEP 4 - Style reusable components
+  - Style project cards, skill badges, buttons, forms, and alerts.
+  - Add hover and focus states for interactive elements.
+  - Style loading, error, empty, and success weather states.
+
+  STEP 5 - Add responsive behavior
+  - Use Bootstrap breakpoints or media queries for small screens.
+  - Adjust typography, spacing, grids, and navigation for mobile devices.
+  - Test the layout at narrow, medium, and wide widths.
+
+  STEP 6 - Add optional dark mode
+  - Define dark theme variables or a dark theme class.
+  - Ensure text, backgrounds, borders, and form controls remain readable.
+
+  STEP 7 - Improve accessibility and motion
+  - Add visible focus indicators.
+  - Maintain sufficient color contrast.
+  - Reduce animations when reduced motion is requested.
+*/
